@@ -1,6 +1,13 @@
 {
   "channels": [
     {
+      "id": "9",
+      "alias": "Channel 9",
+      "name": "Channel 9",
+      "url": "https://contact.gostreaming.tv/Con-11/index.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/channel_9_il.png"
+    },
+    {
       "id": "11",
       "alias": "Kan 11",
       "name": "Kan 11",
@@ -41,6 +48,62 @@
       "name": "Knesset 99",
       "url": "https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/knesset_99_il.png"
+    },
+    {
+      "id": "5sport",
+      "alias": "5Sport",
+      "name": "Sport 5",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5plus",
+      "alias": "5Plus",
+      "name": "Sport 5 Plus",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5live",
+      "alias": "5Live",
+      "name": "Sport 5 Live",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5gold",
+      "alias": "5Gold",
+      "name": "Sport 5 Gold",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5stars",
+      "alias": "5Stars",
+      "name": "Sport 5 Stars",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5max",
+      "alias": "5Max",
+      "name": "Sport 5 Max",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "5sport4k",
+      "alias": "5Sport 4K",
+      "name": "Sport 5 4K",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
+    },
+    {
+      "id": "16",
+      "alias": "Channel 16",
+      "name": "Channel 16",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/channel_16_il.png"
     }
   ]
 }
