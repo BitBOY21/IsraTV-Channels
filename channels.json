@@ -51,49 +51,49 @@
     },
     {
       "id": "5sport",
-      "alias": "5Sport",
+      "alias": "5 Sport",
       "name": "Sport 5",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_il.png"
     },
     {
       "id": "5plus",
-      "alias": "5Plus",
+      "alias": "5 Plus",
       "name": "Sport 5 Plus",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_plus_il.png"
     },
     {
       "id": "5live",
-      "alias": "5Live",
+      "alias": "5 Live",
       "name": "Sport 5 Live",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_live_il.png"
     },
     {
       "id": "5gold",
-      "alias": "5Gold",
+      "alias": "5 Gold",
       "name": "Sport 5 Gold",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_gold_il.png"
     },
     {
       "id": "5stars",
-      "alias": "5Stars",
+      "alias": "5 Stars",
       "name": "Sport 5 Stars",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_stars_il.png"
     },
     {
       "id": "5max",
-      "alias": "5Max",
+      "alias": "5 Max",
       "name": "Sport 5 Max",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_max_il.png"
     },
     {
       "id": "5sport4k",
-      "alias": "5Sport 4K",
+      "alias": "5 Sport 4K",
       "name": "Sport 5 4K",
       "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/sport_5_4K_il.png"
