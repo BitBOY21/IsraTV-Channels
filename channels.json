@@ -19,7 +19,22 @@
       "alias": "Keshet 12",
       "name": "Keshet 12",
       "url": "http://stream.mcquack.net/294/index.m3u8",
-      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/keshet_12_il.png"
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/keshet_12_il.png",
+      "headers": {
+        "Referer": "https://www.mako.co.il/",
+        "Origin": "https://www.mako.co.il",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0"
+      },
+      "resolverType": "entitlement_json",
+      "resolverConfig": {
+        "endpoint": "https://mass.mako.co.il/ClicksStatistics/entitlementsServicesV2.jsp?et=gt&lp=/stream/hls/live/20000821/k12n12wad/index.m3u8&rv=AKAMAI",
+        "method": "POST",
+        "ticketJsonPath": "tickets[0].ticket",
+        "baseStreamUrl": "https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12n12wad/index.m3u8",
+        "headerMatchHost": "mako-streaming.akamaized.net",
+        "ttlSeconds": "720",
+        "fallbackToUrl": "true"
+      }
     },
     {
       "id": "13",
