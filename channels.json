@@ -18,7 +18,7 @@
       "id": "12",
       "alias": "Keshet 12",
       "name": "Keshet 12",
-      "url": "http://stream.mcquack.net/294/index.m3u8",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/keshet_12_il.png",
       "headers": {
         "Referer": "https://www.mako.co.il/",
