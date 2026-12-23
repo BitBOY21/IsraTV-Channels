@@ -42,24 +42,7 @@
       "alias": "Reshet 13",
       "name": "Reshet 13",
       "url": "https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8",
-      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/reshet_13_il.png",
-      "headers": {
-        "Referer": "https://13tv.co.il/",
-        "Origin": "https://13tv.co.il",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "resolverType": "entitlement_json",
-      "resolverConfig": {
-        "enabled": true,
-        "endpoint": "https://5031.frp1.ott.kaltura.com/api_v3/service/asset/action/list",
-        "method": "POST",
-        "contentType": "application/json",
-        "requestBody": "{\"apiVersion\":\"5.3.0.28584\",\"ks\":\"\",\"clientTag\":\"html5:v3.2.2\",\"format\":1,\"service\":\"asset\",\"action\":\"list\",\"filter\":{\"objectType\":\"KalturaAssetFilter\",\"idEqual\":2010263},\"pager\":{\"objectType\":\"KalturaFilterPager\",\"pageSize\":1,\"pageIndex\":1}}",
-        "directUrlJsonPath": "result.objects[0].mediaFiles[1].url",
-        "headerMatchHost": "dsk76kvc9kie6.cloudfront.net",
-        "ttlSeconds": "3600",
-        "fallbackToUrl": "true"
-      }
+      "logoUrl": "https://raw.githubusercontent.com/BitBOY21/IsraTV-Channels/main/logos/reshet_13_il.png"
     },
     {
       "id": "14",
